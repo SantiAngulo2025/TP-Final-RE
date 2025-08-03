@@ -1,0 +1,217 @@
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  font-size: 16px;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+/*--------- HEADER ---------*/
+.div-header {
+  width: 100%;
+  height: 70px;
+  background-color: #161717;
+  padding: 10px 25px;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.div-logo-h1 {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+
+.p-whatsapp {
+  padding-left: 10px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.class-icon {
+  font-size: 24px;
+  margin: 0 10px;
+}
+
+.icons {
+  display: flex;
+}
+
+/*--------- PÁGINA DE LISTA DE CONTACTOS ---------*/
+.hero-div {
+  padding: 30px 33px;
+}
+
+.h2-chat {
+  color: black;
+  font-size: 25px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.search-icon-text {
+  display: flex;
+  align-items: center;
+  border: 1px solid black;
+  border-radius: 15px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.class-icon-black {
+  color: black;
+  margin: 0 10px;
+}
+
+.search {
+  color: black;
+  width: 100%;
+  height: 30px;
+  outline: none;
+  border: none;
+  border-radius: 0 15px 15px 0;
+}
+
+/* Estilos para el item de contacto */
+.div-content-name-img {
+  display: flex;
+  align-items: center;
+  padding: 15px 15px 15px 0px;
+  width: 100%;
+  justify-content: space-between;
+  box-sizing: border-box;
+  border-radius: 10px;
+}
+
+.div-content-name-img:hover {
+  background-color: #f0f0f0;
+}
+
+.info-contact {
+  display: flex;
+  align-items: center;
+}
+
+.img-contact-size {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid black;
+}
+
+.name-contacts {
+  color: black;
+  margin-left: 14px;
+  font-weight: bold;
+}
+
+.last-seen {
+  color: black;
+}
+
+/*--------- PÁGINA DE CHAT INDIVIDUAL ---------*/
+.chat-page-body {
+  background-image: url("https://user-images.githubusercontent.com/15075759/28719144-86dc0f70-73b1-11e7-911d-60d70fcded21.png");
+  background-size: 600px;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Header específico del chat */
+.chat-header .name-contacts {
+  color: white;
+}
+
+.chat-header .img-contact-style {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid white;
+}
+
+/* Barra de chat inferior */
+.content-barChat {
+  margin-top: auto;
+  display: flex;
+  width: 100%;
+  background-color: #000000;
+  padding: 5px 10px;
+  align-items: center;
+}
+
+.writing-bar {
+  flex-grow: 1;
+  height: 40px;
+  border-radius: 20px;
+  border: none;
+  padding: 0 15px;
+  margin: 0 10px;
+  color: black;
+}
+
+
+/* --- Estilos para la lista de mensajes --- */
+
+.chat-simple{
+  background-color: #dcf8c6;
+  margin-top: 15px;
+  margin-left: 15px;
+  max-width: 17%;
+  padding-top: 3px;
+  height: 25px;
+  border-radius: 18px;
+}
+
+.chat-simple-text{
+  text-align: start;
+  padding-left: 20px;
+  color:black;
+  flex-grow: 1;
+}
+
+.chat-messages {
+  flex-grow: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.message {
+  padding: 8px 12px;
+  border-radius: 18px;
+  margin-bottom: 10px;
+  max-width: 70%;
+  color: black;
+}
+
+.user-message {
+  background-color: #dcf8c6; 
+  align-self: flex-end;
+}
+
+/* --- Ajuste al botón de enviar --- */
+.botton-send {
+  height: 35px;
+    background-color: #161717;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px; 
+    color: #54656f;
+    padding: 0 15px;
+}
+
+.bi-arrow-left-circle{
+  margin-right: 15px;
+}
